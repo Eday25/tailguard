@@ -1,0 +1,22 @@
+{
+  "description": "TailGuard \u2014 autonomous risk sentinel for long-tail Solana tokens, grounded in CoinGecko data",
+  "engines": {
+    "node": ">=22"
+  },
+  "name": "tailguard",
+  "private": true,
+  "scripts": {
+    "test": "node --test packages/core/test/scoring.test.ts apps/agent/test/store-cycle.test.ts apps/agent/test/memo.test.ts apps/web/test/render.test.ts",
+    "agent": "node apps/agent/src/index.ts",
+    "agent:watch": "node apps/agent/src/index.ts --watch",
+    "agent:fixture": "node apps/agent/src/index.ts --fixture",
+    "agent:discover": "node apps/agent/src/index.ts --discover",
+    "agent:list": "node apps/agent/src/index.ts --list",
+    "web": "node apps/web/src/server.ts",
+    "agent:memo": "node apps/agent/src/index.ts --memo",
+    "agent:memo-test": "node apps/agent/src/index.ts --memo-test",
+    "export:static": "node deploy/export-static.ts"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

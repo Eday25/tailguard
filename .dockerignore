@@ -1,0 +1,19 @@
+# Secrets and local runtime state — never in an image or upload bundle
+.env
+.env.*
+!.env.example
+*.keypair.json
+*keypair*.json
+data/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+node_modules/
+dist/
+deploy/dist-static/
+.git/
+docs/
+*.log
+.DS_Store
